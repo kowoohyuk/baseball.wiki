@@ -65,12 +65,11 @@
 
 ### 3. 타자가 출루 했을 때
 
-> path : put: /game/play
+> path : put: /game/play/타자id
 
 ```js
 {
   "game_id": 6,
-  "id": 4,
   "at_bat": true // true: 안타, false: 아웃
 }
 ```
