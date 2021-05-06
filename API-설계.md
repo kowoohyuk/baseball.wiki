@@ -34,7 +34,7 @@
 
 ```js
 {
-  "round" : 4,
+  "round" : 4,  // 게임 시작시는 round,turn X
   "turn" : true,//(false : 말)
   "home": {
     "member_list" : [
