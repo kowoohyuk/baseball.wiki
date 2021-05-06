@@ -34,7 +34,8 @@
 
 ```js
 {
-  "round" : 4;
+  "round" : 4,
+  "turn" : true,//(false : 말)
   "home": {
     "member_list" : [
       {
@@ -43,6 +44,7 @@
         "safety": 0, // 안타
         "out": 0, // 아웃
         "id": 0, // 번호
+        "state" : true //현재 타자인지?
       },
       // ...
     ],
