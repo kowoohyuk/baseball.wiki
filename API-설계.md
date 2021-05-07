@@ -30,7 +30,7 @@
 
 ### 2. 경기 시작 (기획서 3p)
 
-> path : get: /game/game_index
+> path : get: /games/{game_id}
 
 ```js
 {
