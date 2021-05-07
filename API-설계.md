@@ -108,7 +108,7 @@
 
 ### 6. 선수 명단 팝업 (기획서 7p)
 
-> path : get: /member/game_id
+> path : get: /games/{game_id}
 
 ```js
 {
