@@ -37,6 +37,7 @@
   "round" : 4,  // 게임 시작시는 round,turn X
   "turn" : true,//(false : 말)
   "home": {
+    "name" : "아몬드 봉봉",
     "member_list" : [
       {
         "name": "김광진",
@@ -52,6 +53,7 @@
     "score": 0 // 재접속 시에도 유지할 수 있도록 팀 별 점수를 받을 수 있어야 합니다!
   },
   "away":{
+    "name" : "베리베리 스토로베리",
     "member_list" : [
       {
        "name": "류현진",
