@@ -4,7 +4,7 @@
 
 ### 1. 초기에 보여줄 리스트 (기획서 2p)
 
-> get: /games
+> path : get: /games
 
 ```js
 {
