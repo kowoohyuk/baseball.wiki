@@ -40,11 +40,11 @@
     "member_list" : [
       {
         "name": "김광진",
-        "at_bat": 0, // 타석
-        "safety": 0, // 안타
+        "plate_appearance": 0, // 타석
+        "at_bat": 0, // 안타
         "out": 0, // 아웃
         "id": 0, // 번호
-        "state" : true //현재 타자인지?
+        "status" : true //현재 타자인지?
       },
       // ...
     ],
@@ -54,12 +54,12 @@
   "away":{
     "member_list" : [
       {
-        "name": "김광진",
-        "at_bat": 0, // 타석
-        "safety": 0, // 안타
+       "name": "류현진",
+        "plate_appearance": 0, // 타석
+        "at_bat": 0, // 안타
         "out": 0, // 아웃
         "id": 0, // 번호
-        "state" : false //
+        "status" : false //현재 타자인지?
       },
       // ...
     ],
