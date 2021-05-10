@@ -73,7 +73,7 @@
 
 ### 3. 타자가 출루 했을 때
 
-> path : put: /game/play/타자id
+> path : put: /players/{player_id}
 
 ```js
 {
@@ -84,7 +84,7 @@
 
 ### 4. 공수교대, 점수가 발생 할 때
 
-> path : put: /game
+> path : put: /games/{game_id}
 
 ```js
 {
@@ -97,7 +97,7 @@
 
 ### 5. 상세 점수 팝업 (기획서 6p)
 
-> path : get: /detail-score/game_id
+> path : get: /games/{game_id}/detail-score
 
 ```js
 {
