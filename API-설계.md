@@ -146,7 +146,7 @@
 
 ### 7. 공수교대
 
-> path : put: /games/{game_id}
+> path : post: /game/{game_id}
 
 ```js
 {
