@@ -146,14 +146,14 @@
 
 ### 7. 공수교대
 
-> path : post: /game/{game_id}
+> path : post:/games/{game_id}
 
 ```js
 {
   "game_id": 7,
-  "team_id": 1
-  "round" :3,
-  "player_id": 3,
+  "team_id": 1, 종료된 팀 아이디
+  "round" :3, 종료된 라운드 
+  "player_id": 3, 마지막 아웃 된 타자
 }
 ```
 
