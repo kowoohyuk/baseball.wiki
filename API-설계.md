@@ -151,6 +151,7 @@
 ```js
 {
   "game_id": 7,
+  "round" :3,
   "player_id": 3,
 }
 ```
